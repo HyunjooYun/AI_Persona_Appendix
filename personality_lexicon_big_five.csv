@@ -1,0 +1,301 @@
+﻿dimension_code,dimension_en,dimension_ko,facet_code,facet_en,facet_ko,polarity,weight,term,source,note
+A,Agreeableness,우호성,A1,Trust,신뢰,high,1.0,믿다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,high,1.0,솔직,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,high,1.0,신뢰,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,high,1.0,안심,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,high,1.0,의지,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,low,-1.0,경계,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,low,-1.0,불신,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,low,-1.0,속다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,low,-1.0,의심,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A1,Trust,신뢰,low,-1.0,찝찝,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,high,1.0,분명히,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,high,1.0,솔직,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,high,1.0,있는그대로,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,high,1.0,정직,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,high,1.0,직접,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,low,-1.0,눈치보다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,low,-1.0,돌려말하다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,low,-1.0,숨기다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,low,-1.0,에둘러,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A2,Straightforwardness,직설성,low,-1.0,포장,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,high,1.0,나누다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,high,1.0,도와주다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,high,1.0,돕다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,high,1.0,배려,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,high,1.0,챙기다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,low,-1.0,내것,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,low,-1.0,모른척,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,low,-1.0,무심,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,low,-1.0,외면,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A3,Altruism,이타성,low,-1.0,이기적,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,high,1.0,맞추다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,high,1.0,수긍,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,high,1.0,양보,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,high,1.0,타협,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,high,1.0,협조,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,low,-1.0,고집,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,low,-1.0,대들다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,low,-1.0,맞서다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,low,-1.0,반박,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A4,Compliance,순응성,low,-1.0,버티다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,high,1.0,겸손,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,high,1.0,낮추다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,high,1.0,소박,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,high,1.0,수수,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,high,1.0,조심스럽다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,low,-1.0,과시,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,low,-1.0,뽐내다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,low,-1.0,우쭐,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,low,-1.0,잘난척,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A5,Modesty,겸손,low,-1.0,허세,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,high,1.0,다정,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,high,1.0,따뜻하다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,high,1.0,마음쓰다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,high,1.0,보듬다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,high,1.0,안쓰럽다,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,low,-1.0,냉정,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,low,-1.0,단호,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,low,-1.0,매정,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,low,-1.0,무심,heuristic_seed,Non-official lexicon for corpus matching
+A,Agreeableness,우호성,A6,Tender-Mindedness,공감성,low,-1.0,차갑다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,high,1.0,능숙,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,high,1.0,실력,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,high,1.0,유능,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,high,1.0,잘하다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,high,1.0,해내다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,low,-1.0,미숙,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,low,-1.0,버벅,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,low,-1.0,서툴다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,low,-1.0,실수,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C1,Competence,유능감,low,-1.0,헤매다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,high,1.0,깔끔,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,high,1.0,순서,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,high,1.0,정돈,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,high,1.0,정리,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,high,1.0,체계,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,low,-1.0,뒤죽박죽,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,low,-1.0,무질서,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,low,-1.0,엉망,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,low,-1.0,지저분,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C2,Order,질서성,low,-1.0,흩어지다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,high,1.0,꼭,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,high,1.0,성실,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,high,1.0,약속,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,high,1.0,지키다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,high,1.0,책임,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,low,-1.0,놓치다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,low,-1.0,대충,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,low,-1.0,미루다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,low,-1.0,어기다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C3,Dutifulness,책임감,low,-1.0,핑계,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,high,1.0,목표,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,high,1.0,성과,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,high,1.0,성취,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,high,1.0,집중,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,high,1.0,해내다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,low,-1.0,느슨,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,low,-1.0,대충,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,low,-1.0,안주,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,low,-1.0,적당히,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C4,Achievement Striving,성취추구,low,-1.0,포기,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,high,1.0,관리,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,high,1.0,꾸준히,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,high,1.0,버티다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,high,1.0,습관,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,high,1.0,참다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,low,-1.0,게으르다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,low,-1.0,귀찮다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,low,-1.0,작심삼일,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,low,-1.0,충동,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C5,Self-Discipline,자기통제,low,-1.0,흐트러지다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,high,1.0,계획,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,high,1.0,따져보다,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,high,1.0,신중,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,high,1.0,점검,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,high,1.0,차근차근,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,low,-1.0,덜컥,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,low,-1.0,막,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,low,-1.0,무턱대고,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,low,-1.0,성급,heuristic_seed,Non-official lexicon for corpus matching
+C,Conscientiousness,성실성,C6,Deliberation,신중성,low,-1.0,즉흥,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,high,1.0,다정,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,high,1.0,따뜻,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,high,1.0,살갑다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,high,1.0,정겹다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,high,1.0,친절,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,low,-1.0,거리감,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,low,-1.0,냉담,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,low,-1.0,딱딱하다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,low,-1.0,무뚝뚝,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E1,Warmth,온정성,low,-1.0,차갑다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,high,1.0,모임,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,high,1.0,사교,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,high,1.0,수다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,high,1.0,어울리다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,high,1.0,친해지다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,low,-1.0,낯가리다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,low,-1.0,내향,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,low,-1.0,은근,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,low,-1.0,조용히,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E2,Gregariousness,사교성,low,-1.0,혼자,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,high,1.0,당당,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,high,1.0,리드,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,high,1.0,주도,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,high,1.0,주장,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,high,1.0,표현하다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,low,-1.0,눈치,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,low,-1.0,머뭇,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,low,-1.0,소심,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,low,-1.0,수동,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E3,Assertiveness,자기주장,low,-1.0,주저,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,high,1.0,바쁘다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,high,1.0,부지런,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,high,1.0,열심히,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,high,1.0,움직이다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,high,1.0,활동,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,low,-1.0,가만히,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,low,-1.0,게으르다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,low,-1.0,늘어지다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,low,-1.0,쉬다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E4,Activity,활동성,low,-1.0,축나다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,high,1.0,도전,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,high,1.0,모험,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,high,1.0,스릴,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,high,1.0,자극,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,high,1.0,짜릿,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,low,-1.0,무난,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,low,-1.0,안전,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,low,-1.0,안정적,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,low,-1.0,익숙,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E5,Excitement-Seeking,자극추구,low,-1.0,평범,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,high,1.0,기쁘다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,high,1.0,신나다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,high,1.0,웃다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,high,1.0,즐겁다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,high,1.0,행복,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,low,-1.0,가라앉다,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,low,-1.0,답답,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,low,-1.0,시무룩,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,low,-1.0,심심,heuristic_seed,Non-official lexicon for corpus matching
+E,Extraversion,외향성,E6,Positive Emotions,긍정정서,low,-1.0,울적,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,high,1.0,걱정,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,high,1.0,긴장,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,high,1.0,불안,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,high,1.0,예민,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,high,1.0,초조,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,low,-1.0,든든,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,low,-1.0,안정,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,low,-1.0,차분,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,low,-1.0,침착,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N1,Anxiety,불안,low,-1.0,편안,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,high,1.0,발끈,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,high,1.0,분노,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,high,1.0,예민하다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,high,1.0,짜증,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,high,1.0,화나다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,low,-1.0,너그럽다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,low,-1.0,여유,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,low,-1.0,온화,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,low,-1.0,유순,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N2,Angry Hostility,적대감,low,-1.0,평온,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,high,1.0,무기력,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,high,1.0,우울,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,high,1.0,지치다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,high,1.0,침울,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,high,1.0,허무,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,low,-1.0,명랑,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,low,-1.0,밝다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,low,-1.0,생기,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,low,-1.0,활기,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N3,Depression,우울,low,-1.0,희망,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,high,1.0,민망,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,high,1.0,부끄럽다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,high,1.0,신경쓰다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,high,1.0,쑥스럽다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,high,1.0,의식하다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,low,-1.0,당당,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,low,-1.0,자연스럽다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,low,-1.0,자유롭다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,low,-1.0,쿨하다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N4,Self-Consciousness,자의식,low,-1.0,편하다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,high,1.0,못참다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,high,1.0,즉흥,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,high,1.0,질러,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,high,1.0,참다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,high,1.0,충동,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,low,-1.0,신중,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,low,-1.0,절제,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,low,-1.0,조절,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,low,-1.0,참다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N5,Impulsiveness,충동성,low,-1.0,통제,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,high,1.0,감당,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,high,1.0,무너지다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,high,1.0,버겁다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,high,1.0,취약,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,high,1.0,휘청,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,low,-1.0,강하다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,low,-1.0,견디다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,low,-1.0,버티다,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,low,-1.0,탄탄,heuristic_seed,Non-official lexicon for corpus matching
+N,Neuroticism,신경성,N6,Vulnerability,취약성,low,-1.0,회복,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,high,1.0,공상,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,high,1.0,그리다,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,high,1.0,몽상,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,high,1.0,상상,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,high,1.0,판타지,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,low,-1.0,구체적,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,low,-1.0,실용,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,low,-1.0,실제,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,low,-1.0,팩트,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O1,Fantasy,상상,low,-1.0,현실,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,high,1.0,감성,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,high,1.0,미감,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,high,1.0,분위기,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,high,1.0,아름답다,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,high,1.0,예쁘다,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,low,-1.0,기능적,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,low,-1.0,무덤덤,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,low,-1.0,밋밋,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,low,-1.0,실용적,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O2,Aesthetics,심미성,low,-1.0,투박,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,high,1.0,감정,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,high,1.0,공감,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,high,1.0,뭉클,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,high,1.0,설레다,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,high,1.0,울컥,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,low,-1.0,건조,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,low,-1.0,담담,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,low,-1.0,덤덤,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,low,-1.0,무감각,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O3,Feelings,감정개방,low,-1.0,무심,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,high,1.0,경험,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,high,1.0,도전,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,high,1.0,변화,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,high,1.0,새롭다,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,high,1.0,시도,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,low,-1.0,고정,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,low,-1.0,늘,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,low,-1.0,반복,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,low,-1.0,원래,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O4,Actions,행동개방,low,-1.0,익숙,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,high,1.0,궁금,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,high,1.0,분석,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,high,1.0,생각,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,high,1.0,아이디어,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,high,1.0,탐구,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,low,-1.0,귀찮다,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,low,-1.0,단순,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,low,-1.0,대충,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,low,-1.0,무관심,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O5,Ideas,지적호기심,low,-1.0,복잡,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,high,1.0,다양성,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,high,1.0,새관점,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,high,1.0,열린,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,high,1.0,유연,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,high,1.0,존중,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,low,-1.0,고정관념,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,low,-1.0,고집,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,low,-1.0,단정,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,low,-1.0,보수적,heuristic_seed,Non-official lexicon for corpus matching
+O,Openness,개방성,O6,Values,가치개방,low,-1.0,편견,heuristic_seed,Non-official lexicon for corpus matching
